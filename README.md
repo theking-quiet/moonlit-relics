@@ -1,3 +1,7 @@
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/theking-quiet/moonlit-relics/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/theking-quiet/moonlit-relics/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+
 # Moonlit Relics
 
 A complete, original, single-file deck-building card game. Open `index.html` in any desktop browser — no install, no network, no dependencies.
